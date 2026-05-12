@@ -1,0 +1,11 @@
+.composer
+.git
+composer
+composer-setup.php
+database/database.sqlite
+node_modules
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+temp-laravel
+vendor
